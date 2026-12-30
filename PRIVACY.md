@@ -1,4 +1,4 @@
-SmartLabel 2.2.2  |  Privacy and local storage
+SmartLabel 2.3.0 and 2.2.2  |  Privacy and local storage
 
 The app converts PDF labels locally. It has no account, analytics or upload
 service. It reads PDFs you add and checks files in the selected output folder
@@ -8,9 +8,19 @@ you print. Cloud sync and network printers follow your own settings.
 
 Community displays a dismissible local promotion for SmartLabel Pro. This
 build does not fetch ads, track views or clicks, or send order data to
-advertisers. If you confirm the optional Pro link, your browser opens
-Gumroad. Its checkout and privacy policy (https://gumroad.com/privacy)
-apply there. SmartLabel does not receive card information. Pro hides the bar.
+advertisers. In 2.2.2, the optional checkout link goes to Gumroad
+(https://gumroad.com/privacy). Existing receipt activation remains available.
+In portable 2.3.0, the optional link opens the Microsoft Store listing. The
+Store edition starting at 2.3.0 asks Microsoft for the signed-in Store
+account's app and Pro entitlement at startup, hourly, on restore and after
+purchase. Microsoft handles Store checkout (https://privacy.microsoft.com/).
+SmartLabel does not receive card details or send label contents for licensing.
+Pro hides the bar.
+
+Starting in 2.3.0, Community keeps local dates and sheet counts only in
+%LOCALAPPDATA%\SmartLabel\print-counts.sqlite3. These counts are separate
+from order history; clearing it does not reset the allowance. Counts are
+not uploaded. The daily allowance renews at local midnight.
 The Microsoft Store package uses Store updates, not the local updater.
 Windows may redirect app data paths and remove private app data when
 uninstalling the Store package. Keep backups of files you want to retain.
